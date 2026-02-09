@@ -1,0 +1,21 @@
+{
+  "name": "property-rent-tech-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Technical test: property rent analytics and validation (TypeScript, Node.js).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "example": "npm run build && node dist/src/example.js",
+    "start": "npm run example"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "typescript": "^5.6.3"
+  }
+}
